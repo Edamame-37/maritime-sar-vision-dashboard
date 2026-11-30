@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.vite/
+coverage/
+logs/
+.pytest_cache/
+.ruff_cache/
+.pycache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.env.*
+!.env.example
